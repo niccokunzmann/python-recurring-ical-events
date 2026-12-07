@@ -53,7 +53,7 @@ sphinx-last-updated-by-git==0.3.8
 sphinx-prompt==1.9.0
 sphinx-sitemap==2.9.1
 sphinx-tabs==3.5.0
-sphinx-toolbox==4.3.1
+sphinx-toolbox==4.4.0
 sphinxcontrib-applehelp==2.0.0
 sphinxcontrib-devhelp==2.0.0
 sphinxcontrib-htmlhelp==2.1.0
