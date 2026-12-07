@@ -17,6 +17,10 @@ To avoid breaking changes breaking your code, install this library fixed to a sp
 
 ## Unreleased
 
+- ...
+
+## v3.10.0
+
 - Add: Include the PEP 561 `py.typed` marker and `Typing :: Typed` classifier so type checkers use the package's annotations. See [Issue 293](https://github.com/niccokunzmann/python-recurring-ical-events/issues/293).
 - Fix: Recognize `RANGE=THISANDFUTURE` in any letter case, as RFC 5545 parameter values are case-insensitive. See [Issue 310](https://github.com/niccokunzmann/python-recurring-ical-events/issues/310).
 - Fix: Keep each occurrence's original `RECURRENCE-ID` after a `THISANDFUTURE` move. Expanded events omit `RANGE` unless recurrence attributes are requested. See [Issue 222](https://github.com/niccokunzmann/python-recurring-ical-events/issues/222).
