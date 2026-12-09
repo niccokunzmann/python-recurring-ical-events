@@ -17,6 +17,10 @@ To avoid breaking changes breaking your code, install this library fixed to a sp
 
 ## Unreleased
 
+## v3.10.3
+
+- Update dependency `x-wr-timezone`.
+
 ## v3.10.2
 
 - Update release process.
