@@ -17,7 +17,10 @@ To avoid breaking changes breaking your code, install this library fixed to a sp
 
 ## Unreleased
 
-- ...
+## v3.10.1
+
+- Move project links from `github.com/niccokunzmann/python-recurring-ical-events` to `github.com/PyCalendar/recurring-ical-events`. See [Issue 286](https://github.com/PyCalendar/recurring-ical-events/issues/286).
+- Transition to PyPI trusted publishing via GitHub Actions.
 
 ## v3.10.0
 
