@@ -91,6 +91,8 @@ jobs:
     - run-tests
     - deploy-tag-to-pypi
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     environment:
       name: github-release
     steps:
