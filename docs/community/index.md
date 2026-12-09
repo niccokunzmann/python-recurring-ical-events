@@ -94,7 +94,7 @@ tox -e py
   This is not about being perfect, only about doing your part of the communication.
   Your are welcome!
 
-[pull request]: https://github.com/niccokunzmann/python-recurring-ical-events/pull
+[pull request]: https://github.com/PyCalendar/recurring-ical-events/pull
 
 #### Extended Testing
 
@@ -136,5 +136,5 @@ To run these checks and see if you can publish the changes, run:
 tox -e docs
 ```
 
-[test folder]: https://github.com/niccokunzmann/python-recurring-ical-events/tree/master/test
-[issue]: https://github.com/niccokunzmann/python-recurring-ical-events/issues
+[test folder]: https://github.com/PyCalendar/recurring-ical-events/tree/master/test
+[issue]: https://github.com/PyCalendar/recurring-ical-events/issues

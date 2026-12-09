@@ -1,6 +1,6 @@
 """The atlassian confluence calendar sets the count value to -1 when future events are deleted.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/128
+See https://github.com/PyCalendar/recurring-ical-events/issues/128
 """
 
 import pytest

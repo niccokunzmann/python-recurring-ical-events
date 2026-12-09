@@ -1,6 +1,6 @@
 """Duplicated instances of the same event are returned in v3.1.0. The bug is not present in v2.1.3.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/164
+See https://github.com/PyCalendar/recurring-ical-events/issues/164
 """
 
 

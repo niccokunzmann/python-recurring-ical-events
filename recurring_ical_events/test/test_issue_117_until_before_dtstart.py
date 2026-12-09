@@ -1,6 +1,6 @@
 """The atlassian confluence calendar sets the until value lower than the DTSTART when then event is deleted.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/117
+See https://github.com/PyCalendar/recurring-ical-events/issues/117
 """
 
 

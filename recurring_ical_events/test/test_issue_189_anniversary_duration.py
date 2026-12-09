@@ -3,7 +3,7 @@
 RFC 5545 lets an anniversary (a VEVENT with a DATE start) span several
 days. Its DURATION must then be a dur-day or dur-week value.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/189
+See https://github.com/PyCalendar/recurring-ical-events/issues/189
 """
 
 from datetime import date

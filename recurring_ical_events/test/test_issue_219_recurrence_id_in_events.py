@@ -3,7 +3,7 @@
 It is problematic to assume that recurrences are identified by their DTSTART.
 This adds the recurrence id to the events.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/219
+See https://github.com/PyCalendar/recurring-ical-events/issues/219
 """
 
 from __future__ import annotations

@@ -1,7 +1,7 @@
 """Test VALARM recurrence.
 
 VALARM is specified in RFC 5545 and RFC 9074.
-See also https://github.com/niccokunzmann/python-recurring-ical-events/issues/186
+See also https://github.com/PyCalendar/recurring-ical-events/issues/186
 """
 
 from datetime import datetime, timedelta, timezone

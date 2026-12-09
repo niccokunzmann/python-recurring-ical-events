@@ -1,6 +1,6 @@
 """We want to check that the DURATION is removed.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/139
+See https://github.com/PyCalendar/recurring-ical-events/issues/139
 """
 
 

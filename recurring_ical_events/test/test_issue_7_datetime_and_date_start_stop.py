@@ -1,7 +1,7 @@
 """
 This file contains the test cases which test that the
 event uses the right class: date or datetime.
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/7
+See https://github.com/PyCalendar/recurring-ical-events/issues/7
 """
 
 import datetime

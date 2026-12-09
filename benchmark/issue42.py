@@ -1,7 +1,7 @@
 # py3
 #
 # This is the benchmark for rrule speed
-# see https://github.com/niccokunzmann/python-recurring-ical-events/issues/42
+# see https://github.com/PyCalendar/recurring-ical-events/issues/42
 #
 
 import sys

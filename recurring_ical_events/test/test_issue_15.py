@@ -1,6 +1,6 @@
 """This file tests the issue 15.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/15
+See https://github.com/PyCalendar/recurring-ical-events/issues/15
 
 calendars = <conftest.ReversedCalendars object at 0x79c21bcb9b70>
 

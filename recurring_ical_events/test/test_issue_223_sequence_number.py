@@ -3,7 +3,7 @@
 A computed, recurring event of a UID taking an event with a higher sequence in account,
 will be of that sequence.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/223
+See https://github.com/PyCalendar/recurring-ical-events/issues/223
 """
 
 from typing import TYPE_CHECKING

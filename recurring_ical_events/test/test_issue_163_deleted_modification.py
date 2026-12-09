@@ -1,6 +1,6 @@
 """EXDATE does not exclude a modified instance for an event with higher SEQUENCE and the same UID.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/163
+See https://github.com/PyCalendar/recurring-ical-events/issues/163
 """
 
 

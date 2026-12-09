@@ -1,7 +1,7 @@
 """The RECURRENCE-ID should not be identical to DTSTART.
 
 That is confusing.
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/243
+See https://github.com/PyCalendar/recurring-ical-events/issues/243
 """
 
 from datetime import datetime

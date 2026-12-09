@@ -39,7 +39,7 @@ html_theme_options = {
     "icon_links": [
         {
             "name": "GitHub",
-            "url": "https://github.com/niccokunzmann/python-recurring-ical-events",
+            "url": "https://github.com/PyCalendar/recurring-ical-events",
             "icon": "fa-brands fa-square-github",
             "type": "fontawesome",
             "attributes": {

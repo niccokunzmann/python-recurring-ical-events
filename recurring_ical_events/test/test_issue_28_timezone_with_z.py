@@ -1,5 +1,5 @@
 """These tests are for Issue 28
-https://github.com/niccokunzmann/python-recurring-ical-events/issues/28
+https://github.com/PyCalendar/recurring-ical-events/issues/28
 
 """
 

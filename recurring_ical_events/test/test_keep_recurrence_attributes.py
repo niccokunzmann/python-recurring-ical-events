@@ -1,7 +1,7 @@
 """Test that some attributes of the calendar objects
 are kept if required.
 
-See Issue 23 https://github.com/niccokunzmann/python-recurring-ical-events/issues/23.
+See Issue 23 https://github.com/PyCalendar/recurring-ical-events/issues/23.
 """
 
 import pytest

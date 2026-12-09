@@ -17,7 +17,7 @@ To release new versions,
 
 1. Edit the Changelog Section.
 2. Create a commit and push it.
-3. Wait for `GitHub Actions <https://github.com/niccokunzmann/python-recurring-ical-events/actions>`_ to finish the build.
+3. Wait for `GitHub Actions <https://github.com/PyCalendar/recurring-ical-events/actions>`_ to finish the build.
 4. Run
 
    .. code-block:: shell

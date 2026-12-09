@@ -1,6 +1,6 @@
 """
 These tests are for issue 36
-https://github.com/niccokunzmann/python-recurring-ical-events/issues/36
+https://github.com/PyCalendar/recurring-ical-events/issues/36
 """
 
 

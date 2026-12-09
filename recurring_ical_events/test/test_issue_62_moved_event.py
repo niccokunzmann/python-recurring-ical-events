@@ -1,7 +1,7 @@
 """
 This tests the move of a december event.
 
-Issue: https://github.com/niccokunzmann/python-recurring-ical-events/issues/62
+Issue: https://github.com/PyCalendar/recurring-ical-events/issues/62
 """
 
 import pytest

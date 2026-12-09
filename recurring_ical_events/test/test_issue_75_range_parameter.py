@@ -1,5 +1,5 @@
 """This tests the range parameter for ics file.
-see https://github.com/niccokunzmann/python-recurring-ical-events/issues/75
+see https://github.com/PyCalendar/recurring-ical-events/issues/75
 Description:  This parameter can be specified on a property that
     specifies a recurrence identifier.  The parameter specifies the
     effective range of recurrence instances that is specified by the

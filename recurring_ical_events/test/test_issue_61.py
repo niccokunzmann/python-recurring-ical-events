@@ -1,6 +1,6 @@
 """This file tests the issue 61.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/61
+See https://github.com/PyCalendar/recurring-ical-events/issues/61
 
 We expect DATE as the value.
 
