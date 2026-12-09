@@ -45,7 +45,7 @@ However, these attributes may differ from the source event:
   They are **not** included in repeated events, see [Issue 23].
   To change this, use ``of(calendar, keep_recurrence_attributes=True)``.
 
-[Issue 23]: https://github.com/niccokunzmann/python-recurring-ical-events/issues/23
+[Issue 23]: https://github.com/PyCalendar/recurring-ical-events/issues/23
 
 ### Generator from `after()` and `all()`
 

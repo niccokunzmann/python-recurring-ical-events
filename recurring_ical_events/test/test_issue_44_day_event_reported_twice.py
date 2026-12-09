@@ -1,7 +1,7 @@
 """
 It seems that the event is reported on its day and the next.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/44
+See https://github.com/PyCalendar/recurring-ical-events/issues/44
 """
 
 import pytest

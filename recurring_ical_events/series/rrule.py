@@ -470,9 +470,9 @@ class Series:
         """Wether to skip this occurrence.
 
         See Issues:
-        - https://github.com/niccokunzmann/python-recurring-ical-events/issues/253
-        - https://github.com/niccokunzmann/python-recurring-ical-events/issues/148
-        - https://github.com/niccokunzmann/python-recurring-ical-events/issues/164
+        - https://github.com/PyCalendar/recurring-ical-events/issues/253
+        - https://github.com/PyCalendar/recurring-ical-events/issues/148
+        - https://github.com/PyCalendar/recurring-ical-events/issues/164
         """
         if modification.has_recurrence_rules() and modification.is_modification():
             if modification.sequence < self.recurrence.sequence:

@@ -1,6 +1,6 @@
 """These test the support of the non-standard X-WR-TIMEZONE attribute.
 
-See Issue 71: https://github.com/niccokunzmann/python-recurring-ical-events/issues/71
+See Issue 71: https://github.com/PyCalendar/recurring-ical-events/issues/71
 """
 
 import datetime

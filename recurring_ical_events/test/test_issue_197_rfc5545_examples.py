@@ -1,6 +1,6 @@
 """Tests for RFC 5545 examples of recurrences.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/197
+See https://github.com/PyCalendar/recurring-ical-events/issues/197
 
 RFC 5545 defines several recurrence examples in Section 3.8.5.3.
 This test file verifies that the library correctly handles these examples.

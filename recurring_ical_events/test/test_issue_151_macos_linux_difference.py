@@ -1,6 +1,6 @@
 """This tests if there is a difference between macOS and Linux
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/151
+See https://github.com/PyCalendar/recurring-ical-events/issues/151
 """
 
 from datetime import datetime, timezone

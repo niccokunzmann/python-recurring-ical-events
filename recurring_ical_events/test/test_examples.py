@@ -103,7 +103,7 @@ def test_german_holidays(calendars):
 def test_exdate_date(calendars):
     """The EXDATE can be a date, too.
 
-    See https://github.com/niccokunzmann/python-recurring-ical-events/pull/121
+    See https://github.com/PyCalendar/recurring-ical-events/pull/121
     """
     assert calendars.date_exclude.at("20231216") == []
 

@@ -1,8 +1,8 @@
 Recurring ICal events for Python
 ================================
 
-.. image:: https://github.com/niccokunzmann/python-recurring-ical-events/actions/workflows/tests.yml/badge.svg
-   :target: https://github.com/niccokunzmann/python-recurring-ical-events/actions/workflows/tests.yml
+.. image:: https://github.com/PyCalendar/recurring-ical-events/actions/workflows/tests.yml/badge.svg
+   :target: https://github.com/PyCalendar/recurring-ical-events/actions/workflows/tests.yml
    :alt: GitHub CI build and test status
 .. image:: https://badge.fury.io/py/recurring-ical-events.svg
    :target: https://pypi.python.org/pypi/recurring-ical-events
@@ -13,8 +13,8 @@ Recurring ICal events for Python
 .. image:: https://img.shields.io/opencollective/all/open-web-calendar?label=support%20on%20open%20collective
    :target: https://opencollective.com/open-web-calendar/
    :alt: Support on Open Collective
-.. image:: https://img.shields.io/github/issues/niccokunzmann/python-recurring-ical-events?logo=github&label=issues%20seek%20funding&color=%230062ff
-   :target: https://polar.sh/niccokunzmann/python-recurring-ical-events
+.. image:: https://img.shields.io/github/issues/PyCalendar/recurring-ical-events?logo=github&label=issues%20seek%20funding&color=%230062ff
+   :target: https://polar.sh/PyCalendar/recurring-ical-events
    :alt: issues seek funding
 
 ICal has some complexity to it:
@@ -33,4 +33,4 @@ Please have a look here:
 .. _Documentation: https://recurring-ical-events.readthedocs.io/
 .. _Changelog: https://recurring-ical-events.readthedocs.io/en/latest/changelog.html
 .. _PyPI package: https://pypi.org/project/recurring-ical-events/
-.. _GitHub repository: https://github.com/niccokunzmann/python-recurring-ical-events
+.. _GitHub repository: https://github.com/PyCalendar/recurring-ical-events

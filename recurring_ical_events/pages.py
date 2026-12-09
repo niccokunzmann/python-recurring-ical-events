@@ -2,8 +2,8 @@
 
 See
 
-- https://github.com/niccokunzmann/python-recurring-ical-events/issues/211
-- https://github.com/niccokunzmann/python-recurring-ical-events/issues/217
+- https://github.com/PyCalendar/recurring-ical-events/issues/211
+- https://github.com/PyCalendar/recurring-ical-events/issues/217
 """
 
 from __future__ import annotations

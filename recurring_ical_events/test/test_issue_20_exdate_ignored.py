@@ -1,6 +1,6 @@
 """
 This tests the issue 20. Exdates seem to be ignored.
-https://github.com/niccokunzmann/python-recurring-ical-events/issues/20
+https://github.com/PyCalendar/recurring-ical-events/issues/20
 
 Another issue of this calendar is that the UNTIL value ends one second
 before the next event.

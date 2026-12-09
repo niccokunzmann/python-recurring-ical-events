@@ -3,7 +3,7 @@
 In case the whole event is edited and receives a new sequence number,
 the exdate should be considered.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/148
+See https://github.com/PyCalendar/recurring-ical-events/issues/148
 """
 
 from datetime import date
@@ -91,7 +91,7 @@ def test_edge_case_1(calendars):
     """Check the edge case.
 
     Here, we do not have a modified event.
-    See https://github.com/niccokunzmann/python-recurring-ical-events/issues/163#issuecomment-2301748873
+    See https://github.com/PyCalendar/recurring-ical-events/issues/163#issuecomment-2301748873
     """
     events = list(calendars["issue_148_edge_case_1"].all())
     assert len(events) == 2
@@ -105,7 +105,7 @@ def test_edge_case_2(calendars):
     """Check the edge case.
 
     This edge case shows that we have a modified event.
-    See https://github.com/niccokunzmann/python-recurring-ical-events/issues/163#issuecomment-2301748873
+    See https://github.com/PyCalendar/recurring-ical-events/issues/163#issuecomment-2301748873
     """
     events = list(calendars["issue_148_edge_case_2"].all())
     assert len(events) == 3

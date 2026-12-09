@@ -4,7 +4,7 @@ any RRULE in them.
 I assume this can happen for example when one accepts a calendar invitation of
 one instance of an recurring event.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/173
+See https://github.com/PyCalendar/recurring-ical-events/issues/173
 """
 
 

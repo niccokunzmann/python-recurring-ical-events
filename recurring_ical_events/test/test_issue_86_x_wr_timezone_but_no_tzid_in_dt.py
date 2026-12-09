@@ -1,6 +1,6 @@
 """
 This tests the fix present in x-wr-timezone v0.0.4.
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/86
+See https://github.com/PyCalendar/recurring-ical-events/issues/86
 
 """
 

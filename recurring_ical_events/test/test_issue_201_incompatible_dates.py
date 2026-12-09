@@ -1,6 +1,6 @@
 """These are tests to make sure that the mixture of datetime and date works.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/201
+See https://github.com/PyCalendar/recurring-ical-events/issues/201
 """
 
 from datetime import date, datetime, timedelta

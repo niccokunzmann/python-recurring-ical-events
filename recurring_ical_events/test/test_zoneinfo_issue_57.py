@@ -1,6 +1,6 @@
 """Test that zoneinfo timezones can be used.
 
-See also Issue https://github.com/niccokunzmann/python-recurring-ical-events/issues/57
+See also Issue https://github.com/PyCalendar/recurring-ical-events/issues/57
 """
 
 import sys

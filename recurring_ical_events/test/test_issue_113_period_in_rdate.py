@@ -1,6 +1,6 @@
 """This tests that RDATE can be a PERIOD.
 
-See https://github.com/niccokunzmann/python-recurring-ical-events/issues/113
+See https://github.com/PyCalendar/recurring-ical-events/issues/113
 
     Value Type:  The default value type for this property is DATE-TIME.
        The value type can be set to DATE or PERIOD.
