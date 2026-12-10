@@ -17,6 +17,10 @@ To avoid breaking changes breaking your code, install this library fixed to a sp
 
 ## Unreleased
 
+- ...
+
+## v3.10.4
+
 - Fix: Query with a time zone that has `localize()` but no `normalize()`, such as the one `dateparser` returns for a UTC offset, instead of raising `AttributeError`. See [Issue 311](https://github.com/niccokunzmann/python-recurring-ical-events/issues/311).
 
 ## v3.10.3
